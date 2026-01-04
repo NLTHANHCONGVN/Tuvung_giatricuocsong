@@ -1,0 +1,201 @@
+<?xml version="1.0"?>
+<presentation title="Tu_vung_tieng_Anh_gia_tri_cuoc_song" width="720.0000000" height="540.0000000" thmbWidth="78.0000000" thmbHeight="59.0000000" frameRate="24.0000000" looping="0" startingSlideShow="" pptVersion="2013" type="compound" hasExternalAudio="0" uid="{05E773A1-2A28-40FD-BDA9-D5134D060DB4}">
+	<presenters/>
+	<references/>
+	<soundAssets>
+		<soundAsset id="sndAsset0" src="sound1.mp3" embedded="0" size="4747" duration="784"/>
+		<soundAsset id="sndAsset1" src="sound2.mp3" embedded="0" size="3806" duration="627"/>
+		<soundAsset id="sndAsset2" src="sound3.mp3" embedded="0" size="3493" duration="575"/>
+		<soundAsset id="sndAsset3" src="sound4.mp3" embedded="0" size="4277" duration="705"/>
+		<soundAsset id="sndAsset4" src="sound5.mp3" embedded="0" size="4590" duration="758"/>
+		<soundAsset id="sndAsset5" src="sound6.mp3" embedded="0" size="3806" duration="627"/>
+		<soundAsset id="sndAsset6" src="sound7.mp3" embedded="0" size="3963" duration="653"/>
+		<soundAsset id="sndAsset7" src="sound8.mp3" embedded="0" size="4277" duration="705"/>
+		<soundAsset id="sndAsset8" src="sound9.mp3" embedded="0" size="5217" duration="862"/>
+		<soundAsset id="sndAsset9" src="sound10.mp3" embedded="0" size="2709" duration="444"/>
+	</soundAssets>
+	<graphicAssets>
+		<graphicAsset id="imgAsset0" src="thmb1.swf" embedded="0"/>
+	</graphicAssets>
+	<playlists/>
+	<narration/>
+	<settings>
+		<navigation>
+			<keyboard enabled="1">
+				<actions>
+					<action name="playPause">
+						<shortcut code="32" control="0" shift="0"/>
+					</action>
+					<action name="nextSlide">
+						<shortcut code="34" control="0" shift="0"/>
+					</action>
+					<action name="previousSlide">
+						<shortcut code="33" control="0" shift="0"/>
+					</action>
+					<action name="nextStep">
+						<shortcut code="13" control="0" shift="0"/>
+					</action>
+					<action name="previousStep">
+						<shortcut code="13" control="0" shift="1"/>
+					</action>
+					<action name="firstSlide">
+						<shortcut code="36" control="1" shift="0"/>
+					</action>
+					<action name="lastSlide">
+						<shortcut code="35" control="1" shift="0"/>
+					</action>
+					<action name="lastViewedSlide">
+						<shortcut code="8" control="0" shift="0"/>
+					</action>
+					<action name="slideStart">
+						<shortcut code="36" control="0" shift="0"/>
+					</action>
+					<action name="slideEnd">
+						<shortcut code="35" control="0" shift="0"/>
+					</action>
+					<action name="seekForward">
+						<shortcut code="39" control="0" shift="0"/>
+					</action>
+					<action name="seekBackward">
+						<shortcut code="37" control="0" shift="0"/>
+					</action>
+					<action name="volumeUp">
+						<shortcut code="38" control="0" shift="0"/>
+					</action>
+					<action name="volumeDown">
+						<shortcut code="40" control="0" shift="0"/>
+					</action>
+					<action name="toggleFullscreen">
+						<shortcut code="70" control="1" shift="0"/>
+					</action>
+				</actions>
+			</keyboard>
+			<mouse enabled="1" target="step"/>
+			<gesture zoom="1"/>
+		</navigation>
+		<skin>
+			<currentTemplate id="FULL"/>
+			<colorSettings>
+				<color id="button.content.normal">#FFFFFF</color>
+				<color id="button.content.over">#FFFFFF</color>
+				<color id="button.face.normal">#777777</color>
+				<color id="button.face.over">#575757</color>
+				<color id="companyLogo.background">#FFFFFF</color>
+				<color id="hyperlink">#097CE7</color>
+				<color id="listItem.face.over">#E8E8E8</color>
+				<color id="listItem.face.pressed">#6E6E6E</color>
+				<color id="listItem.label.over">#000000</color>
+				<color id="listItem.label.pressed">#FFFFFF</color>
+				<color id="listItem.label.visited">#A1A1A1</color>
+				<color id="page.background">#8A8A8A</color>
+				<color id="panel.background">#F7F7F7</color>
+				<color id="panel.text">#323232</color>
+				<color id="player.background">#D4D4D4</color>
+				<color id="popup.background">#FFFFFF</color>
+				<color id="progress.background">#6E6E6E</color>
+				<color id="progress.loading">#D0D0D0</color>
+				<color id="progress.playback">#A1A1A1</color>
+				<color id="text">#4D4D4D</color>
+			</colorSettings>
+			<controlPanelSettings>
+				<visible>true</visible>
+				<showOutline>false</showOutline>
+				<showPlayPause>true</showPlayPause>
+				<showRewind>true</showRewind>
+				<showVolumeControl>true</showVolumeControl>
+				<showCCButton>false</showCCButton>
+				<showPrevButton>true</showPrevButton>
+				<showNextButton>true</showNextButton>
+				<showSlideOnlyButton>true</showSlideOnlyButton>
+				<progressBar>
+					<visible>true</visible>
+					<enabled>true</enabled>
+					<showLabels>true</showLabels>
+					<mode>slideTimeline</mode>
+				</progressBar>
+				<navigationMode>bySlides</navigationMode>
+			</controlPanelSettings>
+			<titlePanelSettings>
+				<showLogo>false</showLogo>
+				<visible>true</visible>
+				<buttons>
+					<button type="attachments" visible="true"/>
+					<button type="presenterInfo" visible="true"/>
+					<button type="markerTools" visible="true"/>
+					<button type="notes" visible="false"/>
+					<button type="outline" visible="false"/>
+				</buttons>
+			</titlePanelSettings>
+			<outlinePanelSettings>
+				<numberEntries>true</numberEntries>
+				<highlightViewedEntries>true</highlightViewedEntries>
+				<thumbnails>true</thumbnails>
+				<search>true</search>
+				<multilevel>true</multilevel>
+			</outlinePanelSettings>
+			<sidePanelSettings>
+				<showAtLeft>false</showAtLeft>
+				<showLogo>false</showLogo>
+				<showPresenterInfo>false</showPresenterInfo>
+				<showPresenterVideo>true</showPresenterVideo>
+				<visible>true</visible>
+				<tabsPanel>
+					<showOutline>true</showOutline>
+					<showNotes>true</showNotes>
+				</tabsPanel>
+			</sidePanelSettings>
+		</skin>
+		<appearance fullScreen="1" showSlidePreloader="1"/>
+		<playback autoStart="1" syncWithVideoNarration="1" enableVideoControl="1" resumePresentationPlayback="never"/>
+	</settings>
+	<slides embedded="0">
+		<slide index="0" title="" titleNormalized="" src="slide1.swf" size="51017" advanceOnTime="0" framesCount="1" hasEmbeddedFlashClip="0" hidden="0" level="0" advanceOnClick="1" thumbnailAssetId="imgAsset0">
+			<sounds>
+				<sound id="sound0" soundAssetId="sndAsset0" hasTriggerEffects="1" slides="999" repeat="1" volume="0.8000000" effect="0"/>
+				<sound id="sound1" soundAssetId="sndAsset1" hasTriggerEffects="1" slides="999" repeat="1" volume="0.8000000" effect="0"/>
+				<sound id="sound2" soundAssetId="sndAsset2" hasTriggerEffects="1" slides="999" repeat="1" volume="0.8000000" effect="0"/>
+				<sound id="sound3" soundAssetId="sndAsset3" hasTriggerEffects="1" slides="999" repeat="1" volume="0.8000000" effect="0"/>
+				<sound id="sound4" soundAssetId="sndAsset4" hasTriggerEffects="1" slides="999" repeat="1" volume="0.8000000" effect="0"/>
+				<sound id="sound5" soundAssetId="sndAsset5" hasTriggerEffects="1" slides="999" repeat="1" volume="0.8000000" effect="0"/>
+				<sound id="sound6" soundAssetId="sndAsset6" hasTriggerEffects="1" slides="999" repeat="1" volume="0.8000000" effect="0"/>
+				<sound id="sound7" soundAssetId="sndAsset7" hasTriggerEffects="1" slides="999" repeat="1" volume="0.8000000" effect="0"/>
+				<sound id="sound8" soundAssetId="sndAsset8" hasTriggerEffects="1" slides="999" repeat="1" volume="0.8000000" effect="0"/>
+				<sound id="sound9" soundAssetId="sndAsset9" hasTriggerEffects="1" slides="999" repeat="1" volume="0.8000000" effect="0"/>
+			</sounds>
+			<videos/>
+			<transitionEffect name="" duration="0.0000000" soundId="" looped="0"/>
+			<soundCommands/>
+			<videoCommands/>
+			<animationSteps>
+				<step start="0" end="0" playTime="0.0010000" pauseTime="0.0000000"/>
+			</animationSteps>
+			<notes/>
+			<notesNormalized/>
+			<notesHtml/>
+			<text>TỪ VỰNG TIẾNG ANH – GIÁ TRỊ CUỘC SỐNG
+STT
+Từ tiếng Anh / Phiên âm / Cách đọc : Nghĩa tiếng Việt
+Đọc
+1
+Diamond /ˈdaɪə.mənd/ /đai-mần/: Kim cương
+2
+Time /taɪm/ /thai-m/: Thời gian
+3
+Love /lʌv/ /lớp/: Tình yêu
+4
+Family /ˈfæm.əl.i/ /fa-mờ-li/: Gia đình
+5
+Friendship /ˈfrend.ʃɪp/ /ph-ren-đờ-síp/: Tình bạn
+6
+Life /laɪf/ /lai-ph/: Cuộc sống
+7
+Knowledge /ˈnɒl.ɪdʒ/ /nô-lịt/: Tri thức
+8
+Freedom /ˈfriː.dəm/ /ph-ri-đờm/: Tự do
+9
+Happiness /ˈhæp.i.nəs/ /ha-pi-nịt/: Hạnh phúc
+10
+Hope /həʊp/ /hốp/: Hy vọng</text>
+		</slide>
+	</slides>
+</presentation>
